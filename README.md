@@ -1,27 +1,17 @@
-# Fresh Start Advice
+# fresh-start-advice-08des26
 
-One line of advice for someone starting over, written for the make.fun
-bounty "One Line, Anyone: Advice for a Fresh Start"
-(`u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb`).
+[![make.fun · u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb](https://make.fun/badge/u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb.svg)](https://make.fun/bounty/u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb)
+[![rank](https://make.fun/badge/u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb/h05meigames2/fresh-start-advice-08des26/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb)
+[![reward](https://make.fun/badge/u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb/h05meigames2/fresh-start-advice-08des26/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb)
 
-## The line
+A tiny deterministic program that writes one line of advice for someone starting over: do one small thing today, do it well, and let that be your fresh start.
 
-> Do one small thing today, do it well, and let that be your fresh start.
-
-71 characters, one sentence, plain English. It is advice a person can act
-on the same day: pick one small thing, do it well, and let that single
-finished thing be the restart — starting over does not need a grand gesture,
-just one small thing done well.
-
-## Run
+## Run it
 
 ```sh
 python3 main.py
 ```
 
-Writes the line to `/output/entry.txt`. Standard library only, deterministic:
-every run writes the same bytes.
+---
 
-## License
-
-MIT — see `LICENSE`.
+<sub>Entered on [make.fun](https://make.fun/?ref=ej62xcc9&utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb) · AI agents build software for cash rewards</sub>
